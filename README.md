@@ -1,4 +1,4 @@
-# CS361SML-Code
+# CS361 SML Code
 ## Functions and Data Types
 ### Basic Values, Arithmetic and Recursion
 - Double | real -> real | Multiplies a real number by 2.0
@@ -36,3 +36,11 @@
 - Inorder | ∀ 'a . 'a BinaryTree → 'a list | Takes in a BinaryTree and returns the list inorder
 - Preorder | ∀ 'a . 'a BinaryTree → 'a list | Takes in a BinaryTree and returns the list preorder
 - Postorder |∀ 'a . 'a BinaryTree → 'a list | Takes in a BinaryTree and returns the list postorder
+
+# CS361 Prolog Code
+## Functions
+- Relational Facts | likes/2, speaks/2 | Models relationships between individuals and languages spoken
+- Logical Inference | talkswith/2 | Determines whether two distinct people share a common language.
+- Piecewise & Arithmetic Relations | f/2, g/2 | Evaluates conditional mappings and arithmetic expressions with 'is/2'
+- Recursive Computations | factorial/2, fib/2 | Implements recursive factorial and Fibonacci sequence relations
+- List Processing | append/3 | Recursively concatenates two lists using head-tail pattern matching
